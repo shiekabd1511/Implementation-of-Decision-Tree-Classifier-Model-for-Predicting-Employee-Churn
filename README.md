@@ -1,6 +1,6 @@
 # Implementation-of-Decision-Tree-Classifier-Model-for-Predicting-Employee-Churn
-# Name: Abhishek Kannan M
-# Reg no: 212224040007
+# Name: Sheik Abdullah
+# Reg no: 212224253001
 
 
 
